@@ -1,0 +1,25 @@
+{
+ "자료": "대전광역시_대전예술의전당 무대음향 기자재 현황",
+ "제공기관": "대전광역시",
+ "원천 목록 번호": "15081742",
+ "원천": "https://www.data.go.kr/data/15081742/fileData.do",
+ "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000002446763&fileDetailSn=1",
+ "수집일": "2026-12-01",
+ "기준일": "2021-09-28",
+ "이용조건": "제한 없음",
+ "분야": "문화예술",
+ "원본": "Release 첨부 15081742.csv",
+ "크기": 2086,
+ "지문": "d57db722d7a107c3",
+ "건수": 42,
+ "남긴 칸": [
+  "list",
+  "Section",
+  "Item",
+  "Manufacturer",
+  "Model",
+  "Quantity"
+ ],
+ "뺀 칸": [],
+ "상태": "성공"
+}
