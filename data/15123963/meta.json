@@ -1,0 +1,33 @@
+{
+ "자료": "충청남도 예산군_충청남도 예산군_도시계획정보시스템 공공 문화체육시설 현황",
+ "제공기관": "충청남도 예산군",
+ "원천 목록 번호": "15123963",
+ "원천": "https://www.data.go.kr/data/15123963/fileData.do",
+ "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000002820974&fileDetailSn=1",
+ "수집일": "2026-12-01",
+ "기준일": "2023-09-25",
+ "이용조건": "제한 없음",
+ "분야": "체육 / 문화 일반",
+ "원본": "Release 첨부 15123963.csv",
+ "크기": 11027,
+ "지문": "69c7858fb35e6c71",
+ "건수": 70,
+ "남긴 칸": [
+  "PRESENT_SN",
+  "LCLAS_CL",
+  "MLSFC_CL",
+  "SCLAS_CL",
+  "ATRB_SE",
+  "WTNNC_SN",
+  "NTFC_SN",
+  "DGM_NM",
+  "SIGNGU_SE",
+  "DRAWING_NO",
+  "EXCUT_SE",
+  "CREATE_DAT",
+  "DGM_AR",
+  "DGM_LT"
+ ],
+ "뺀 칸": [],
+ "상태": "성공"
+}
