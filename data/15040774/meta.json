@@ -1,0 +1,36 @@
+{
+ "자료": "경상북도_상주시_공지사항(생활체육공원)",
+ "제공기관": "경상북도 상주시",
+ "원천 목록 번호": "15040774",
+ "원천": "https://www.data.go.kr/data/15040774/fileData.do",
+ "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000001588721&fileDetailSn=1",
+ "수집일": "2026-12-01",
+ "기준일": "2019-11-08",
+ "이용조건": "제한 없음",
+ "분야": "체육",
+ "원본": "Release 첨부 15040774.csv",
+ "크기": 235482,
+ "지문": "d344d11b94e88e92",
+ "건수": 76,
+ "남긴 칸": [
+  "seq",
+  "thread",
+  "depth",
+  "memid",
+  "secret",
+  "title",
+  "readcount",
+  "contents",
+  "sFILE1",
+  "sFILE2",
+  "sFILE3",
+  "commentCount",
+  "isNotice",
+  "transdate",
+  "creatDate"
+ ],
+ "뺀 칸": [
+  "email"
+ ],
+ "상태": "성공"
+}
