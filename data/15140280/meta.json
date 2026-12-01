@@ -1,0 +1,26 @@
+{
+ "자료": "인천관광공사_인천NOW정보",
+ "제공기관": "인천관광공사",
+ "원천 목록 번호": "15140280",
+ "원천": "https://www.data.go.kr/data/15140280/fileData.do",
+ "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003561505&fileDetailSn=1",
+ "수집일": "2026-12-01",
+ "기준일": "2024-12-30",
+ "이용조건": "공공저작물 : 출처표시, 상업적 이용금지, 변경금지 (제 4유형)",
+ "분야": "관광·축제",
+ "원본": "Release 첨부 15140280.csv",
+ "크기": 58039,
+ "지문": "92c311f0b4213ccc",
+ "건수": 697,
+ "남긴 칸": [
+  "인천(now)제목",
+  "인천(now) 정보(post_info)",
+  "인천(now) 컨텐츠 타이틀(CNTS_TITLE)",
+  "서브 타이틀",
+  "컨텐츠 요약(CNTS_SUMMARY)",
+  "플레이스 소재지(TRRSRT_BPLC_ADRES)",
+  "홈페이지 URL(TRRSRT_HMPG_URL)"
+ ],
+ "뺀 칸": [],
+ "상태": "성공"
+}
