@@ -4,7 +4,7 @@
  "원천 목록 번호": "15098395",
  "원천": "https://www.data.go.kr/data/15098395/fileData.do",
  "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000003607918&fileDetailSn=1",
- "수집일": "2026-12-01",
+ "수집일": "2026-12-07",
  "기준일": "2025-02-24",
  "이용조건": "제한 없음",
  "분야": "도서관·독서·출판",
@@ -23,7 +23,7 @@
  ],
  "뺀 칸": [],
  "상태": "성공",
- "정리본": "Release files-2026-12-01 첨부 15098395-latest.csv.gz (본문에 두지 않음: 20MB 넘음)",
+ "정리본": "Release files-2026-12-07 첨부 15098395-latest.csv.gz (본문에 두지 않음: 20MB 넘음)",
  "정리본 크기": 22353579,
- "정리본 sha256": "225b16026147a72ca9b5f7fa6701e113231f5a1dbda91d1b3cadea889e8be12b"
+ "정리본 sha256": "b4508bc1aea5395adecf5bdb2e7f12ee82719c40f82dabbd80c4661c56940904"
 }
