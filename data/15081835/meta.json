@@ -3,19 +3,19 @@
  "제공기관": "대전광역시",
  "원천 목록 번호": "15081835",
  "원천": "https://www.data.go.kr/data/15081835/fileData.do",
- "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000002741578&fileDetailSn=1",
- "수집일": "2026-12-01",
+ "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000007782372&fileDetailSn=1",
+ "수집일": "2026-12-07",
  "기준일": "2023-06-19",
  "이용조건": "제한 없음",
  "분야": "문화예술 / 문화 일반",
  "원본": "Release 첨부 15081835.csv",
- "크기": 2601,
- "지문": "779e16cebb4f61c8",
- "건수": 59,
+ "크기": 1286,
+ "지문": "d5160480f4555041",
+ "건수": 24,
  "남긴 칸": [
   "해당연도",
   "강좌명",
-  "정원"
+  "참여인원"
  ],
  "뺀 칸": [
   "강사명"
