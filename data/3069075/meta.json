@@ -4,7 +4,7 @@
  "원천 목록 번호": "3069075",
  "원천": "https://www.data.go.kr/data/3069075/fileData.do",
  "받은 주소": "https://www.data.go.kr/cmm/cmm/fileDownload.do?atchFileId=FILE_000000002871430&fileDetailSn=1",
- "수집일": "2026-12-01",
+ "수집일": "2026-12-08",
  "기준일": "2024-01-24",
  "이용조건": "제한 없음",
  "분야": "문화관광(분류)",
@@ -23,7 +23,7 @@
   "저자명"
  ],
  "상태": "성공",
- "정리본": "Release files-2026-12-01 첨부 3069075-latest.csv.gz (본문에 두지 않음: 20MB 넘음)",
+ "정리본": "Release files-2026-12-08 첨부 3069075-latest.csv.gz (본문에 두지 않음: 20MB 넘음)",
  "정리본 크기": 31491739,
- "정리본 sha256": "dcbf916f2d46a13a1ed41e4e49614f8c3d83ed7bc324461381b8e15e9ed9fd54"
+ "정리본 sha256": "383d3ecee046c574a43ffe65de21d7c0a23017f439bafb58a068a9448e56c9e0"
 }
